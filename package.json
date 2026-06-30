@@ -10,7 +10,7 @@
     "ios": "react-native run-ios",
     "prestart": "npm run generate-env",
     "lint": "eslint .",
-    "start": "react-native start",
+    "start": "node init && react-native start",
     "pretest": "npm run generate-env",
     "test": "jest"
   },
